@@ -1,0 +1,11 @@
+Order_ID,Product,Category,Quantity,Price,Region
+1,Laptop,Electronics,2,50000,South
+2,Mouse,Accessories,5,500,North
+3,Keyboard,Accessories,3,1000,East
+4,Mobile,Electronics,4,20000,West
+5,Monitor,Electronics,2,12000,South
+6,Mouse,Accessories,6,500,East
+7,Laptop,Electronics,1,50000,North
+8,Keyboard,Accessories,4,1000,West
+9,Mobile,Electronics,3,20000,South
+10,Monitor,Electronics,2,12000,East
